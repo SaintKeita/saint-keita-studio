@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Saint Keita Studio</title>
+<meta name="description" content="Websites for DMV small businesses. Built fast, hosted on AWS, kept up to date for one flat monthly price.">
+<link rel="canonical" href="__SITE_URL__/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saint Keita Studio">
+<meta property="og:title" content="Saint Keita Studio · Websites for the DMV">
+<meta property="og:description" content="Websites for DMV small businesses. Built fast, hosted on AWS, kept up to date for one flat monthly price.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Saint Keita Studio","description":"Websites for DMV small businesses. Built fast, hosted on AWS, kept up to date for one flat monthly price.","url":"__SITE_URL__/","areaServed":["Washington, DC","Maryland","Virginia"],"address":{"@type":"PostalAddress","addressRegion":"MD","addressCountry":"US"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
+</head>
+<body>
+<style>
+/* Layout: an editorial studio page. Full-bleed black hero with a big serif line, then quiet bands: offer, process, pricing, concept work, FAQ, contact. */
+:root{
+  --ink:#0a0a0b; --ink2:#121214; --line:#2a2b2f; --silver:#c4c7ce; --mist:#8a8e97; --paper:#f3f3f1; --white:#ffffff; --crimson:#b3242c;
+  --serif:"Cormorant Garamond","Times New Roman",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.65 var(--sans)}
+a{color:inherit}
+.band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:88px}
+.in{max-width:1120px;margin:0 auto}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--mist);margin:0 0 18px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,54px);line-height:1.05;margin-bottom:18px}
+h3{font-size:26px;line-height:1.15}
+p{margin:0;max-width:62ch;color:var(--silver)}
+
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--ink)}
+nav .in{display:flex;align-items:center;gap:20px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 14px/1 var(--sans);letter-spacing:.32em}
+.mark svg{width:28px;height:28px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;font-size:14px;color:var(--silver)}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--white)}
+.cta{display:inline-block;background:var(--paper);color:var(--ink);text-decoration:none;font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:14px 22px;border:1px solid var(--paper);transition:background .2s,color .2s}
+.cta:hover{background:transparent;color:var(--paper)}
+.cta.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+.cta.ghost:hover{border-color:var(--paper)}
+nav .cta{padding:10px 16px;font-size:12px}
+@media (max-width:760px){nav ul{display:none}nav .cta{margin-left:auto}}
+
+/* hero */
+.hero{padding-block:96px 80px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;right:-8%;top:-10%;width:min(620px,70vw);aspect-ratio:1;max-width:100%;
+  background:radial-gradient(circle at 50% 50%,rgba(196,199,206,.12),transparent 62%);pointer-events:none}
+.hero h1{font-size:clamp(48px,9vw,112px);line-height:.95;letter-spacing:-.01em;max-width:11ch}
+.hero h1 em{font-style:italic;color:var(--silver)}
+.hero p.lead{font-size:19px;margin-top:28px;max-width:50ch}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mist)}
+.facts b{display:block;font:500 30px/1.1 var(--serif);color:var(--paper)}
+
+/* offer */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
+.cell{background:var(--ink);padding:30px 26px;display:grid;gap:12px;align-content:start}
+.cell .ico{width:34px;height:34px;color:var(--silver)}
+.cell p{font-size:15px}
+@media (max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.light{background:var(--paper);color:var(--ink)}
+.light p{color:#3d3f45}
+.light .eyebrow{color:#6b6e76}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px;counter-reset:s}
+.step{border-top:1px solid #1112;padding-top:18px;display:grid;gap:10px;align-content:start}
+.step .n{font:500 44px/1 var(--serif);color:#9a9ca3}
+.step h3{font-size:24px}
+.step p{font-size:15px}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px;align-items:start}
+.plan{border:1px solid var(--line);padding:30px 26px;display:grid;gap:18px;background:var(--ink2)}
+.plan.pick{border-color:var(--silver)}
+.plan .tag{font:700 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
+.plan.pick .tag{color:var(--paper)}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font:500 52px/1 var(--serif);color:var(--white)}
+.price span{color:var(--mist);font-size:14px}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:var(--silver)}
+.plan li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:10px}
+.plan li::before{content:"";width:8px;height:1px;background:var(--silver);margin-top:12px}
+.plan .cta{text-align:center}
+.note{margin-top:22px;font-size:14px;color:var(--mist)}
+@media (max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
+
+/* concepts */
+.concepts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.card{display:grid;gap:14px}
+.shot{aspect-ratio:4/3;max-width:100%;border:1px solid var(--line);position:relative;overflow:hidden;display:grid;align-content:end;padding:20px}
+.shot .bar{position:absolute;inset:0 0 auto;height:24px;background:rgba(0,0,0,.35);display:flex;gap:5px;align-items:center;padding-left:9px}
+.shot .bar i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45)}
+.shot .nm{font:600 clamp(24px,3vw,32px)/1 var(--serif)}
+.shot .sb{font:600 10px/1.6 var(--sans);letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin-top:6px}
+.shot .btn{justify-self:start;margin-top:14px;font:700 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:8px 12px}
+.c1{background:linear-gradient(160deg,#1b1410,#3b2618);color:#f2e2cc}.c1 .btn{background:#e7b46a;color:#1b1410}
+.c2{background:linear-gradient(160deg,#0d1716,#123b36);color:#dff3ee}.c2 .btn{background:#dff3ee;color:#0d1716}
+.c3{background:linear-gradient(160deg,#f4efe9,#e0d6cb);color:#2b1d1a}.c3 .btn{background:#2b1d1a;color:#f4efe9}
+.card h3{font-size:22px}
+a.card{text-decoration:none;color:inherit}
+a.card .concept-flag{color:var(--paper)}
+a.card:hover .shot{border-color:var(--silver)}
+a.card .shot{transition:border-color .2s}
+.about{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px;align-items:center}
+.sigil{color:var(--silver);aspect-ratio:1;max-width:100%;border:1px solid var(--line);display:grid;place-items:center;padding:16%}
+.sigil svg{width:100%;height:auto}
+@media (max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.sigil{max-width:220px}}
+.card p{font-size:14px}
+.concept-flag{font:700 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
+@media (max-width:860px){.concepts{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;font:500 22px/1.3 var(--serif);display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);color:var(--mist)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;font-size:15px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+input,select,textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--paper);background:var(--ink2);border:1px solid var(--line);padding:12px 14px;width:100%;min-width:0}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--silver)}
+.cta:focus-visible,summary:focus-visible,a:focus-visible{outline:1px solid var(--paper);outline-offset:3px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.msg{font-size:14px;color:var(--silver);min-height:1.4em}
+@media (max-width:860px){.contact,.two{grid-template-columns:minmax(0,1fr)}}
+
+footer{border-top:1px solid var(--line);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px;color:var(--mist);font-size:13px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+</style>
+
+<nav>
+  <div class="in">
+    <a class="mark" href="#top" aria-label="Saint Keita Studio home">
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <path d="M20 36V18M20 24l-7-6M20 21l6-5M20 28l5-3"/><circle cx="20" cy="12" r="8"/><circle cx="11" cy="17" r="4.5" opacity=".6"/><circle cx="29" cy="16" r="4.5" opacity=".6"/><path d="M12 36h16"/>
+      </svg>SKS
+    </a>
+    <ul>
+      <li><a href="#what">What you get</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <a class="cta" href="#contact">Get a quote</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in">
+    <p class="eyebrow">Saint Keita Studio · Websites for the DMV</p>
+    <h1>Your business, <em>online</em> in seven days.</h1>
+    <p class="lead">Fast, good-looking websites for barbershops, restaurants, food trucks, salons and caterers in DC, Maryland and Virginia. Built by hand, hosted on Amazon Web Services, and kept up to date for one flat monthly price.</p>
+    <div class="row">
+      <a class="cta" href="#contact">Get a free quote</a>
+      <a class="cta ghost" href="#pricing">See pricing</a>
+    </div>
+    <div class="facts">
+      <div><b>7 days</b>from yes to live</div>
+      <div><b>99.9%</b>uptime on AWS</div>
+      <div><b>$0</b>surprise fees</div>
+      <div><b>1 text</b>to request a change</div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="what">
+  <div class="in">
+    <p class="eyebrow">What you get</p>
+    <h2>Everything a customer looks for before they walk in.</h2>
+    <p>Most people check you out on their phone first. Your site answers the three things they want to know: what you offer, when you're open, and how to book or order.</p>
+    <div class="grid3">
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="2"/><path d="M14 25h4"/></svg>
+        <h3>Built for phones</h3>
+        <p>Loads fast on any phone, looks sharp on any screen. Your menu, services and prices are easy to read with one thumb.</p>
+      </div>
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="14" cy="14" r="8"/><path d="M20 20l8 8"/></svg>
+        <h3>Found on Google</h3>
+        <p>Set up with your Google Business Profile, map listing and the basics that help you show up for "barber near me".</p>
+      </div>
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="4" y="7" width="24" height="20" rx="1"/><path d="M4 13h24M11 3v7M21 3v7"/></svg>
+        <h3>Book and order</h3>
+        <p>Buttons that go straight to your booking app, online ordering, Instagram, phone or text. No new system to learn.</p>
+      </div>
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M16 3l11 5v7c0 7-5 12-11 14C10 27 5 22 5 15V8z"/></svg>
+        <h3>Secure and backed up</h3>
+        <p>Hosted on Amazon Web Services with HTTPS, the same cloud big companies run on. Your site stays up when it gets busy.</p>
+      </div>
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 25h22M8 21l5-6 4 4 7-9"/></svg>
+        <h3>Monthly check-in</h3>
+        <p>A short report each month: how many people visited, what they clicked, and where they found you.</p>
+      </div>
+      <div class="cell">
+        <svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 7h22v14H13l-6 5v-5H5z"/></svg>
+        <h3>Changes by text</h3>
+        <p>New hours, a holiday special, a price change. Text it over and it's on the site, usually the same day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band light" id="how">
+  <div class="in">
+    <p class="eyebrow">How it works</p>
+    <h2>Four steps. You only do the first one.</h2>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Quick call</h3><p>Fifteen minutes about your business, your customers and what you want the site to do.</p></div>
+      <div class="step"><span class="n">02</span><h3>Design</h3><p>You get a first look within three days, built around your logo, colors and photos.</p></div>
+      <div class="step"><span class="n">03</span><h3>Your edits</h3><p>Tell me what to change. Two full rounds of changes are included.</p></div>
+      <div class="step"><span class="n">04</span><h3>Live</h3><p>Your site goes live on your own domain, and I keep it running and updated.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="in">
+    <p class="eyebrow">Pricing</p>
+    <h2>One setup fee. One flat monthly price.</h2>
+    <p>No contracts. Cancel any time and keep your domain.</p>
+    <div class="plans">
+      <div class="plan">
+        <span class="tag">Starter</span>
+        <div class="price"><b>$300</b><span>setup · then $30/mo</span></div>
+        <ul><li>One-page site</li><li>Services, hours, map and contact</li><li>Booking or order button</li><li>Hosting, HTTPS and domain setup</li><li>Changes by text</li></ul>
+        <a class="cta ghost" href="#contact" data-plan="Starter">Choose Starter</a>
+      </div>
+      <div class="plan pick">
+        <span class="tag">Business · most picked</span>
+        <div class="price"><b>$600</b><span>setup · then $50/mo</span></div>
+        <ul><li>Up to five pages</li><li>Full menu or service list with prices</li><li>Photo gallery</li><li>Google Business Profile setup</li><li>Monthly visitor report</li><li>Everything in Starter</li></ul>
+        <a class="cta" href="#contact" data-plan="Business">Choose Business</a>
+      </div>
+      <div class="plan">
+        <span class="tag">Custom</span>
+        <div class="price"><b>Quote</b><span>for bigger builds</span></div>
+        <ul><li>Online ordering or payments</li><li>Catering and event request forms</li><li>Multiple locations</li><li>Anything else you need built</li></ul>
+        <a class="cta ghost" href="#contact" data-plan="Custom">Ask about Custom</a>
+      </div>
+    </div>
+    <p class="note">Already have a site that's slow or out of date? I'll rebuild it at the same prices.</p>
+  </div>
+</section>
+
+<section class="band" id="work" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <p class="eyebrow">Concept work</p>
+    <h2>The look, for three kinds of business.</h2>
+    <p>These are design concepts for made-up businesses, to show the range. Your site is designed around your own brand.</p>
+    <div class="concepts">
+      <div class="card">
+        <div class="shot c1"><div class="bar"><i></i><i></i><i></i></div><div class="nm">Ember &amp; Oak</div><div class="sb">Smokehouse · Concept</div><span class="btn">Order pickup</span></div>
+        <span class="concept-flag">Restaurant concept</span><h3>Menu up front, order in one tap</h3><p>Warm and loud, with the menu, hours and pickup ordering on the first screen.</p>
+      </div>
+      <a class="card live" href="work/fade-theory/">
+        <div class="shot c2"><div class="bar"><i></i><i></i><i></i></div><div class="nm">Fade Theory</div><div class="sb">Barbershop · Concept</div><span class="btn">Book a chair</span></div>
+        <span class="concept-flag">Barbershop concept · open the demo →</span><h3>Every barber, every opening</h3><p>Barber profiles, prices for each cut, and live online booking: pick a barber, a day and an open time.</p>
+      </a>
+      <div class="card">
+        <div class="shot c3"><div class="bar"><i></i><i></i><i></i></div><div class="nm">Atelier Nia</div><div class="sb">Braids &amp; locs · Concept</div><span class="btn">See styles</span></div>
+        <span class="concept-flag">Salon concept</span><h3>A gallery that sells the style</h3><p>Big photos of each style with the price and time next to it, so clients book what they saw.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about" style="border-top:1px solid var(--line)">
+  <div class="in about">
+    <div class="sigil" aria-hidden="true">
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width=".9">
+        <path d="M20 36V18M20 24l-7-6M20 21l6-5M20 28l5-3"/><circle cx="20" cy="12" r="8"/><circle cx="11" cy="17" r="4.5" opacity=".6"/><circle cx="29" cy="16" r="4.5" opacity=".6"/><path d="M12 36h16"/>
+      </svg>
+    </div>
+    <div>
+      <p class="eyebrow">About the studio</p>
+      <h2>I'm Keita. I build the site, and I'm the one you text.</h2>
+      <p>Saint Keita Studio is me, based in Prince George's County. Before this I ran operations as COO of a DMV catering company, so I know what it takes to keep a small business running: the orders, the DMs, the customers asking what time you close.</p>
+      <p style="margin-top:14px">My other half is engineering. I came up through aerospace engineering and now build on Amazon Web Services, the same cloud big companies use. That's where your site lives: fast, secure and backed up.</p>
+      <p style="margin-top:14px">No agency layers and no ticket system. You get one person who cares whether your phone rings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band light">
+  <div class="in">
+    <p class="eyebrow">Questions</p>
+    <h2>Before you ask.</h2>
+    <div class="faq" style="border-color:#1112">
+      <details style="border-color:#1112"><summary>Do I own my website?</summary><p>Yes. The domain is in your name and the content is yours. If you ever leave, I hand everything over.</p></details>
+      <details style="border-color:#1112"><summary>What do I need to have ready?</summary><p>Your logo if you have one, a few photos, your services or menu with prices, and your hours. If you don't have photos, we'll work out a plan.</p></details>
+      <details style="border-color:#1112"><summary>Why $30 to $50 a month?</summary><p>It covers hosting on AWS, security updates, backups, your monthly report and changes whenever you need them. No hourly bills.</p></details>
+      <details style="border-color:#1112"><summary>Can you just fix my Instagram link-in-bio instead?</summary><p>A real site does what a link-in-bio can't: it shows up on Google, it loads fast and it looks like an established business. It still links to your Instagram.</p></details>
+      <details style="border-color:#1112"><summary>Which areas do you work with?</summary><p>All of the DMV: DC, Prince George's and Montgomery counties, Northern Virginia and beyond. Calls and edits happen by phone or text, so distance doesn't matter.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="in contact">
+    <div>
+      <p class="eyebrow">Get a quote</p>
+      <h2>Tell me about your business.</h2>
+      <p>I'll get back to you within a day with a price and a timeline. No pressure and no hard sell.</p>
+    </div>
+    <form id="quote" novalidate>
+      <div class="two">
+        <label for="q-name">Your name<input id="q-name" name="name" autocomplete="name" required></label>
+        <label for="q-biz">Business name<input id="q-biz" name="business" required></label>
+      </div>
+      <div class="two">
+        <label for="q-phone">Phone<input id="q-phone" name="phone" type="tel" autocomplete="tel" required></label>
+        <label for="q-type">Type of business
+          <select id="q-type" name="type"><option>Barbershop</option><option>Restaurant</option><option>Food truck</option><option>Salon</option><option>Catering</option><option>Other</option></select>
+        </label>
+      </div>
+      <label for="q-plan">Plan
+        <select id="q-plan" name="plan"><option>Not sure yet</option><option>Starter</option><option>Business</option><option>Custom</option></select>
+      </label>
+      <input type="text" name="website" id="q-web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <label for="q-msg">Anything else<textarea id="q-msg" name="message" placeholder="Do you have a site now? Anything you want it to do?"></textarea></label>
+      <button class="cta" type="submit">Send</button>
+      <p class="msg" id="q-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span>© 2026 Saint Keita Studio · Prince George's County, MD</span>
+    <span>Websites hosted on Amazon Web Services</span>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // On AWS, Terraform writes the API's address here. Left as the placeholder = preview mode.
+  const API = "__API_BASE__";
+  const LIVE = API.indexOf("__") !== 0;
+  if (LIVE) fetch(API + "/hit", {method: "POST", keepalive: true, headers: {"Content-Type": "text/plain"}, body: JSON.stringify({site: "studio", path: location.pathname})}).catch(() => {});
+  const form = document.getElementById("quote");
+  const status = document.getElementById("q-status");
+  document.querySelectorAll("[data-plan]").forEach(a => a.addEventListener("click", () => {
+    document.getElementById("q-plan").value = a.dataset.plan;
+  }));
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(form));
+    if (!data.name.trim() || !data.business.trim() || !data.phone.trim()) {
+      status.textContent = "Add your name, business name and phone so I can reach you.";
+      return;
+    }
+    if (!LIVE) {
+      status.textContent = "Preview only: this form starts sending once the studio site is live.";
+      return;
+    }
+    status.textContent = "Sending…";
+    try {
+      const r = await fetch(API + "/lead", {method: "POST", headers: {"Content-Type": "text/plain"}, body: JSON.stringify(data)});
+      if (!r.ok) throw new Error(r.status);
+      form.reset();
+      status.textContent = "Got it. You'll hear back within a day.";
+    } catch (err) {
+      status.textContent = "That didn't go through. Check your connection and press Send again.";
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and fill in.
+lead_email = "you@example.com" # quote requests land here; confirm the email AWS sends
+
+# Once you buy the domain in Route 53, put it here and apply again.
+studio_domain = ""
+
+# One line per client. The key must match a folder under sites/.
+clients = {
+  fade-theory = {} # demo site on a free CloudFront address
+  # some-shop = { domain = "someshop.com" }  # their domain, hosted zone in this account
+}

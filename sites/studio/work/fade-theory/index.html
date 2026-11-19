@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fade Theory Barbershop · Concept by Saint Keita Studio</title>
+<meta name="description" content="Concept site by Saint Keita Studio: a barbershop with prices, barber profiles and live online booking.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1716'/%3E%3Cpath d='M9 23L23 9M12 9h11v11' stroke='%235fd3b8' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0d1716;--panel:#122220;--panel2:#173029;--line:#1f3532;--fg:#dff3ee;--dim:#8fb0a9;--accent:#5fd3b8;--bad:#ff8a7a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.banner{background:var(--accent);color:var(--bg);text-align:center;font-size:13px;font-weight:600;padding:8px 16px}
+.banner a{color:inherit}
+header{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;margin:0}
+h1{font-size:clamp(56px,12vw,120px);line-height:.9}
+.tag{color:var(--dim);font-size:18px;margin:16px 0 28px;max-width:46ch}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);font:600 15px/1 Inter,sans-serif;text-decoration:none;padding:14px 24px;margin:0 10px 10px 0;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:44px;margin-bottom:20px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.row small{display:block;color:var(--dim);font-size:13px}
+.row b{font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;font-weight:400}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.barber{background:var(--panel);border:1px solid var(--line);padding:20px}
+.av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#1f3532);margin-bottom:12px}
+.barber p{margin:4px 0 14px;color:var(--dim);font-size:14px}
+.book{display:grid;gap:22px;background:var(--panel);border:1px solid var(--line);padding:24px}
+.step h3{font-size:22px;margin-bottom:10px;color:var(--dim)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:transparent;color:var(--fg);border:1px solid var(--line);padding:9px 14px;font:500 14px/1.2 Inter,sans-serif;cursor:pointer;min-width:0}
+.chip small{display:block;color:var(--dim);font-size:11px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.chip[aria-pressed="true"] small{color:var(--bg)}
+.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.hint{color:var(--dim);font-size:14px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:13px;color:var(--dim)}
+input{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);padding:11px 12px;width:100%;min-width:0}
+input:focus{outline:none;border-color:var(--accent)}
+.status{min-height:1.5em;font-size:15px}
+.status.bad{color:var(--bad)}
+.done{border:1px solid var(--accent);padding:20px;background:var(--panel2)}
+.done b{font-family:"Bebas Neue",Impact,sans-serif;font-size:30px;font-weight:400;display:block}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;color:var(--dim)}
+.info b{display:block;color:var(--fg);margin-bottom:4px}
+footer{padding:32px 0;color:var(--dim);font-size:13px}
+footer a{color:var(--fg)}
+@media (max-width:560px){.fields{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="banner">Concept site by <a href="__SITE_URL__/">Saint Keita Studio</a>. Fade Theory is a made-up shop, and bookings here are demos.</div>
+<header><div class="w">
+  <h1>Fade Theory</h1>
+  <p class="tag">Clean fades, sharp lineups and beard work in Laurel, MD. Walk-ins welcome, appointments first.</p>
+  <a class="btn" href="#book">Book a chair</a><a class="btn alt" href="#prices">See prices</a>
+</div></header>
+
+<section id="prices"><div class="w">
+  <h2>Cuts &amp; prices</h2>
+  <div class="row"><div>Skin fade<small>Taper or high/mid/low, finished with a razor line</small></div><b>$35</b></div>
+  <div class="row"><div>Classic cut<small>Scissor or clipper, styled</small></div><b>$30</b></div>
+  <div class="row"><div>Beard sculpt<small>Hot towel, shape and lineup</small></div><b>$20</b></div>
+  <div class="row"><div>Cut + beard<small>The full reset</small></div><b>$50</b></div>
+  <div class="row"><div>Kids (12 and under)<small>Any style</small></div><b>$25</b></div>
+</div></section>
+
+<section id="team"><div class="w">
+  <h2>The barbers</h2>
+  <div class="team">
+    <div class="barber"><div class="av"></div><b>Marcus</b><p>Fades and designs · 9 years</p><a class="btn" href="#book" data-pick="marcus">Book Marcus</a></div>
+    <div class="barber"><div class="av"></div><b>Andre</b><p>Beards and classic cuts · 6 years</p><a class="btn" href="#book" data-pick="andre">Book Andre</a></div>
+    <div class="barber"><div class="av"></div><b>Jaylen</b><p>Kids and quick cuts · 3 years</p><a class="btn" href="#book" data-pick="jaylen">Book Jaylen</a></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="w">
+  <h2>Book a chair</h2>
+  <div class="book" id="bookBox">
+    <div class="step"><h3>1 · Service</h3><div class="chips" id="services"></div></div>
+    <div class="step"><h3>2 · Barber</h3><div class="chips" id="barbers"></div></div>
+    <div class="step"><h3>3 · Day</h3><div class="chips" id="days"></div></div>
+    <div class="step"><h3>4 · Time</h3><div id="slotArea" class="hint">Pick a barber and a day to see open times.</div></div>
+    <form class="step" id="who" novalidate>
+      <h3>5 · You</h3>
+      <div class="fields">
+        <label for="b-name">Name<input id="b-name" autocomplete="name" required></label>
+        <label for="b-phone">Phone<input id="b-phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <p class="status" id="bStatus" role="status"></p>
+      <button class="btn" id="bookBtn" type="submit" disabled>Book it</button>
+    </form>
+  </div>
+</div></section>
+
+<section><div class="w info">
+  <div><b>Hours</b>Tue–Fri 10–8<br>Sat 8–6 · Sun 10–3<br>Closed Monday</div>
+  <div><b>Find us</b>Main Street<br>Laurel, MD</div>
+  <div><b>Questions</b>Text the shop any time.<br>We answer between cuts.</div>
+</div></section>
+<footer><div class="w">Site by <a href="__SITE_URL__/">Saint Keita Studio</a> · Hosted on AWS</div></footer>
+
+<script>
+(() => {
+  const API = "__API_BASE__";
+  const LIVE = API.indexOf("__") !== 0;
+  const $ = id => document.getElementById(id);
+  const SERVICES = [["skin-fade", "Skin fade", "$35"], ["classic", "Classic cut", "$30"], ["beard", "Beard sculpt", "$20"], ["full", "Cut + beard", "$50"], ["kids", "Kids cut", "$25"]];
+  const BARBERS = [["marcus", "Marcus"], ["andre", "Andre"], ["jaylen", "Jaylen"]];
+  const pick = {service: null, barber: null, date: null, time: null};
+
+  function chip(label, sub, onClick) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", "false");
+    b.textContent = label;
+    if (sub) { const s = document.createElement("small"); s.textContent = sub; b.append(s); }
+    b.addEventListener("click", onClick);
+    return b;
+  }
+  function select(group, btn) {
+    group.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === btn)));
+  }
+  function ready() { $("bookBtn").disabled = !(pick.service && pick.barber && pick.date && pick.time); }
+
+  SERVICES.forEach(([id, name, price]) => {
+    const b = chip(name, price, () => { pick.service = id; select($("services"), b); ready(); });
+    $("services").append(b);
+  });
+  BARBERS.forEach(([id, name]) => {
+    const b = chip(name, "", () => { pick.barber = id; select($("barbers"), b); loadSlots(); });
+    b.dataset.id = id; $("barbers").append(b);
+  });
+  // Next 14 days the shop is open (closed Mondays), in the shop's local calendar.
+  const base = new Date(); base.setHours(12, 0, 0, 0);
+  for (let i = 0; i < 15; i++) {
+    const d = new Date(base); d.setDate(base.getDate() + i);
+    if (d.getDay() === 1) continue;
+    const iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    const label = i === 0 ? "Today" : d.toLocaleDateString("en-US", {weekday: "short"});
+    const b = chip(label, d.toLocaleDateString("en-US", {month: "short", day: "numeric"}), () => { pick.date = iso; select($("days"), b); loadSlots(); });
+    $("days").append(b);
+  }
+  document.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", () => {
+    const b = $("barbers").querySelector('[data-id="' + a.dataset.pick + '"]'); if (b) b.click();
+  }));
+
+  const fmt = t => { const [h, m] = t.split(":").map(Number); return ((h + 11) % 12 + 1) + ":" + String(m).padStart(2, "0") + (h < 12 ? " AM" : " PM"); };
+
+  async function loadSlots() {
+    pick.time = null; ready();
+    const area = $("slotArea");
+    if (!pick.barber || !pick.date) return;
+    if (!LIVE) { area.className = "hint"; area.textContent = "Preview: open times appear here once the site is live on AWS."; return; }
+    area.className = "hint"; area.textContent = "Checking open times…";
+    try {
+      const r = await fetch(API + "/slots?barber=" + encodeURIComponent(pick.barber) + "&date=" + encodeURIComponent(pick.date));
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error || "error");
+      if (!data.slots.length) { area.textContent = "No open times that day. Try another day or barber."; return; }
+      area.className = "slots"; area.textContent = "";
+      data.slots.forEach(t => { const b = chip(fmt(t), "", () => { pick.time = t; select(area, b); ready(); }); area.append(b); });
+    } catch (e) {
+      area.className = "hint"; area.textContent = "Couldn't load times. Check your connection and pick the day again.";
+    }
+  }
+
+  $("who").addEventListener("submit", async e => {
+    e.preventDefault();
+    const st = $("bStatus"); st.className = "status";
+    const name = $("b-name").value.trim(), phone = $("b-phone").value.trim();
+    if (!name || !phone) { st.className = "status bad"; st.textContent = "Add your name and phone so the shop can reach you."; return; }
+    if (!LIVE) { st.textContent = "Preview: booking goes live once the site is on AWS."; return; }
+    $("bookBtn").disabled = true; st.textContent = "Booking…";
+    try {
+      const r = await fetch(API + "/book", {method: "POST", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({...pick, name, phone})});
+      const data = await r.json();
+      if (!r.ok) { st.className = "status bad"; st.textContent = data.error || "That didn't go through."; if (r.status === 409) loadSlots(); else ready(); return; }
+      const d = new Date(data.date + "T12:00:00");
+      const box = $("bookBox"); box.textContent = "";
+      const done = document.createElement("div"); done.className = "done";
+      const b = document.createElement("b"); b.textContent = "You're booked";
+      const p = document.createElement("p");
+      p.textContent = data.service + " with " + data.barber + ", " + d.toLocaleDateString("en-US", {weekday: "long", month: "long", day: "numeric"}) + " at " + fmt(data.time) + ". This is a demo, so no one will actually be waiting.";
+      done.append(b, p); box.append(done);
+    } catch (err) {
+      st.className = "status bad"; st.textContent = "That didn't go through. Check your connection and try again."; ready();
+    }
+  });
+
+  if (LIVE) fetch(API + "/hit", {method: "POST", keepalive: true, headers: {"Content-Type": "text/plain"}, body: JSON.stringify({site: "fade-theory", path: location.pathname})}).catch(() => {});
+})();
+</script>
+</body>
+</html>
