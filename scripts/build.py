@@ -18,7 +18,7 @@ head = f"""<!doctype html>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="__SITE_URL__/">
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
-<meta name="theme-color" content="#0a0a0b">
+<meta name="theme-color" content="#0B0B0D">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Saint Keita Studio">
 <meta property="og:title" content="Saint Keita Studio · Websites for the DMV">

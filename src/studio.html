@@ -3,9 +3,10 @@
 <meta name="description" content="Websites for DMV small businesses. Built fast, hosted on AWS, kept up to date for one flat monthly price.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: an editorial studio page. Full-bleed black hero with a big serif line, then quiet bands: offer, process, pricing, concept work, FAQ, contact. */
+/* Brand: bone-white #F2EDE4 on black #0B0B0D, one burgundy gem #7A1F2B. Motif: the circuit tree — hollow square nodes and 45° traces.
+   Layout: an editorial studio page. Full-bleed black hero with a big serif line, then quiet bands: offer, process, pricing, concept work, FAQ, contact. */
 :root{
-  --ink:#0a0a0b; --ink2:#121214; --line:#2a2b2f; --silver:#c4c7ce; --mist:#8a8e97; --paper:#f3f3f1; --white:#ffffff; --crimson:#b3242c;
+  --ink:#0B0B0D; --ink2:#131215; --line:#2A2724; --silver:#BDB6AB; --mist:#8C857B; --paper:#F2EDE4; --white:#F2EDE4; --wine:#7A1F2B; --wine-lit:#A33A49;
   --serif:"Cormorant Garamond","Times New Roman",Georgia,serif;
   --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:dark;
@@ -16,7 +17,8 @@ body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.65 var(--sans
 a{color:inherit}
 .band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:88px}
 .in{max-width:1120px;margin:0 auto}
-.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--mist);margin:0 0 18px}
+.eyebrow{display:flex;align-items:center;gap:12px;font:600 13px/1 var(--sans);letter-spacing:.04em;color:var(--mist);margin:0 0 20px}
+.eyebrow::before{content:"";width:7px;height:7px;flex:none;border:1.5px solid var(--wine-lit)}
 h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance;margin:0}
 h2{font-size:clamp(34px,5vw,54px);line-height:1.05;margin-bottom:18px}
 h3{font-size:26px;line-height:1.15}
@@ -33,18 +35,19 @@ nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;font-si
 nav ul a{text-decoration:none}
 nav ul a:hover{color:var(--white)}
 .cta{display:inline-block;background:var(--paper);color:var(--ink);text-decoration:none;font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:14px 22px;border:1px solid var(--paper);transition:background .2s,color .2s}
-.cta:hover{background:transparent;color:var(--paper)}
+.cta:hover{background:var(--wine);border-color:var(--wine);color:var(--paper)}
 .cta.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
-.cta.ghost:hover{border-color:var(--paper)}
+.cta.ghost:hover{background:transparent;border-color:var(--paper)}
 nav .cta{padding:10px 16px;font-size:12px}
 @media (max-width:760px){nav ul{display:none}nav .cta{margin-left:auto}}
 
 /* hero */
 .hero{padding-block:96px 80px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero::after{content:"";position:absolute;right:-8%;top:-10%;width:min(620px,70vw);aspect-ratio:1;max-width:100%;
-  background:radial-gradient(circle at 50% 50%,rgba(196,199,206,.12),transparent 62%);pointer-events:none}
+.hero .tree{position:absolute;right:max(-80px,calc(50% - 690px));top:50%;transform:translateY(-50%);height:min(100%,680px);width:auto;opacity:.12;pointer-events:none}
+.hero .in{position:relative;z-index:1}
+@media (max-width:860px){.hero .tree{top:24px;right:-110px;transform:none;height:300px;opacity:.08}}
 .hero h1{font-size:clamp(48px,9vw,112px);line-height:.95;letter-spacing:-.01em;max-width:11ch}
-.hero h1 em{font-style:italic;color:var(--silver)}
+.hero h1 em{font-style:italic}
 .hero p.lead{font-size:19px;margin-top:28px;max-width:50ch}
 .hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mist)}
@@ -53,17 +56,18 @@ nav .cta{padding:10px 16px;font-size:12px}
 /* offer */
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
 .cell{background:var(--ink);padding:30px 26px;display:grid;gap:12px;align-content:start}
-.cell .ico{width:34px;height:34px;color:var(--silver)}
+.cell .ico{width:34px;height:34px;color:var(--paper)}
 .cell p{font-size:15px}
 @media (max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
 
 /* process */
 .light{background:var(--paper);color:var(--ink)}
-.light p{color:#3d3f45}
-.light .eyebrow{color:#6b6e76}
+.light p{color:#4A443D}
+.light .eyebrow{color:#6E675E}
+.light .eyebrow::before{border-color:var(--wine)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px;counter-reset:s}
-.step{border-top:1px solid #1112;padding-top:18px;display:grid;gap:10px;align-content:start}
-.step .n{font:500 44px/1 var(--serif);color:#9a9ca3}
+.step{border-top:1px solid #0B0B0D22;padding-top:18px;display:grid;gap:10px;align-content:start}
+.step .n{font:500 44px/1 var(--serif);color:var(--wine)}
 .step h3{font-size:24px}
 .step p{font-size:15px}
 @media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -72,7 +76,7 @@ nav .cta{padding:10px 16px;font-size:12px}
 /* pricing */
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px;align-items:start}
 .plan{border:1px solid var(--line);padding:30px 26px;display:grid;gap:18px;background:var(--ink2)}
-.plan.pick{border-color:var(--silver)}
+.plan.pick{border-color:var(--wine-lit);box-shadow:inset 0 3px 0 var(--wine)}
 .plan .tag{font:700 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
 .plan.pick .tag{color:var(--paper)}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -80,7 +84,8 @@ nav .cta{padding:10px 16px;font-size:12px}
 .price span{color:var(--mist);font-size:14px}
 .plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:var(--silver)}
 .plan li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:10px}
-.plan li::before{content:"";width:8px;height:1px;background:var(--silver);margin-top:12px}
+.plan li::before{content:"";width:6px;height:6px;border:1.5px solid var(--mist);margin-top:8px}
+.plan.pick li::before{border-color:var(--wine-lit)}
 .plan .cta{text-align:center}
 .note{margin-top:22px;font-size:14px;color:var(--mist)}
 @media (max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
@@ -100,11 +105,11 @@ nav .cta{padding:10px 16px;font-size:12px}
 .card h3{font-size:22px}
 a.card{text-decoration:none;color:inherit}
 a.card .concept-flag{color:var(--paper)}
-a.card:hover .shot{border-color:var(--silver)}
+a.card:hover .shot{border-color:var(--wine-lit)}
 a.card .shot{transition:border-color .2s}
 .about{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px;align-items:center}
-.sigil{color:var(--silver);aspect-ratio:1;max-width:100%;border:1px solid var(--line);display:grid;place-items:center;padding:16%}
-.sigil svg{width:100%;height:auto}
+.sigil{aspect-ratio:1;max-width:100%;border:1px solid var(--line);background:var(--ink2);display:grid;place-items:center;padding:14%}
+.sigil img{width:100%;height:100%;object-fit:contain}
 @media (max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.sigil{max-width:220px}}
 .card p{font-size:14px}
 .concept-flag{font:700 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
@@ -125,7 +130,7 @@ form{display:grid;gap:14px}
 label{display:grid;gap:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
 input,select,textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--paper);background:var(--ink2);border:1px solid var(--line);padding:12px 14px;width:100%;min-width:0}
 textarea{min-height:110px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--silver)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--wine-lit)}
 .cta:focus-visible,summary:focus-visible,a:focus-visible{outline:1px solid var(--paper);outline-offset:3px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .msg{font-size:14px;color:var(--silver);min-height:1.4em}
@@ -153,6 +158,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-betwe
 </nav>
 
 <header class="band hero" id="top">
+  <img class="tree" src="/logo.svg" alt="" aria-hidden="true">
   <div class="in">
     <p class="eyebrow">Saint Keita Studio · Websites for the DMV</p>
     <h1>Your business, <em>online</em> in seven days.</h1>
@@ -276,11 +282,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-betwe
 
 <section class="band" id="about" style="border-top:1px solid var(--line)">
   <div class="in about">
-    <div class="sigil" aria-hidden="true">
-      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width=".9">
-        <path d="M20 36V18M20 24l-7-6M20 21l6-5M20 28l5-3"/><circle cx="20" cy="12" r="8"/><circle cx="11" cy="17" r="4.5" opacity=".6"/><circle cx="29" cy="16" r="4.5" opacity=".6"/><path d="M12 36h16"/>
-      </svg>
-    </div>
+    <div class="sigil"><img src="/logo.svg" alt="The Saint Keita Studio tree"></div>
     <div>
       <p class="eyebrow">About the studio</p>
       <h2>I'm Keita. I build the site, and I'm the one you text.</h2>
@@ -296,12 +298,12 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-betwe
   <div class="in">
     <p class="eyebrow">Questions</p>
     <h2>Before you ask.</h2>
-    <div class="faq" style="border-color:#1112">
-      <details style="border-color:#1112"><summary>Do I own my website?</summary><p>Yes. The domain is in your name and the content is yours. If you ever leave, I hand everything over.</p></details>
-      <details style="border-color:#1112"><summary>What do I need to have ready?</summary><p>Your logo if you have one, a few photos, your services or menu with prices, and your hours. If you don't have photos, we'll work out a plan.</p></details>
-      <details style="border-color:#1112"><summary>Why $30 to $50 a month?</summary><p>It covers hosting on AWS, security updates, backups, your monthly report and changes whenever you need them. No hourly bills.</p></details>
-      <details style="border-color:#1112"><summary>Can you just fix my Instagram link-in-bio instead?</summary><p>A real site does what a link-in-bio can't: it shows up on Google, it loads fast and it looks like an established business. It still links to your Instagram.</p></details>
-      <details style="border-color:#1112"><summary>Which areas do you work with?</summary><p>All of the DMV: DC, Prince George's and Montgomery counties, Northern Virginia and beyond. Calls and edits happen by phone or text, so distance doesn't matter.</p></details>
+    <div class="faq" style="border-color:#0B0B0D22">
+      <details style="border-color:#0B0B0D22"><summary>Do I own my website?</summary><p>Yes. The domain is in your name and the content is yours. If you ever leave, I hand everything over.</p></details>
+      <details style="border-color:#0B0B0D22"><summary>What do I need to have ready?</summary><p>Your logo if you have one, a few photos, your services or menu with prices, and your hours. If you don't have photos, we'll work out a plan.</p></details>
+      <details style="border-color:#0B0B0D22"><summary>Why $30 to $50 a month?</summary><p>It covers hosting on AWS, security updates, backups, your monthly report and changes whenever you need them. No hourly bills.</p></details>
+      <details style="border-color:#0B0B0D22"><summary>Can you just fix my Instagram link-in-bio instead?</summary><p>A real site does what a link-in-bio can't: it shows up on Google, it loads fast and it looks like an established business. It still links to your Instagram.</p></details>
+      <details style="border-color:#0B0B0D22"><summary>Which areas do you work with?</summary><p>All of the DMV: DC, Prince George's and Montgomery counties, Northern Virginia and beyond. Calls and edits happen by phone or text, so distance doesn't matter.</p></details>
     </div>
   </div>
 </section>
